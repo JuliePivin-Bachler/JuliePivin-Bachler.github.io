@@ -2,8 +2,7 @@
 layout: about
 title: About me
 permalink: /
-subtitle: PhD in Computer Science (Cybernetics)</a>, Utrecht University, the Netherlands. # <a href='https://www.uu.nl/staff/JRPivinBachler'>
-
+subtitle: PhD in Computer Science (Cybernetics), Utrecht University, the Netherlands.
 profile:
   align: right
   image: pic_aboutme_color.jpg
