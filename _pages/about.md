@@ -2,7 +2,7 @@
 layout: about
 title: About me
 permalink: /
-subtitle: PhD in Computer Science (Cybernetics), Utrecht University, the Netherlands.
+subtitle: PhD in Computer Science, Utrecht University, the Netherlands.
 profile:
   align: right
   image: pic_aboutme_color.jpg
