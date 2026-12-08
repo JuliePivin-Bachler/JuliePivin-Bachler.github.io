@@ -3,13 +3,13 @@
 # -----------------------------------------------------------------------------
 
 title: blank # the website title (if blank, full name will be used instead)
-first_name: Julie
+first_name: Dr. Julie
 middle_name: R.
 last_name: Pivin-Bachler
 contact_note: >
   The easiest way to reach me is through e-mail :).
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Julie Pivin-Bachler's professional website.
+  Dr. Julie Pivin-Bachler's professional website.
 footer_text: >
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 keywords: # add your own keywords or leave empty
