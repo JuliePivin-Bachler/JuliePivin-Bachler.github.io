@@ -1,9 +1,9 @@
 {
   "basics": {
-    "name": "Julie R. Pivin-Bachler",
+    "name": "Dr. Julie R. Pivin-Bachler",
     "image": "",
     "email": "julie@pivin-bachler.eu",
-    "summary": "Currently completing a PhD in Cybernetics (expected to end in November 2026), I am a curious and motivated researcher focused on non-standard cases in computing. My research addresses accessibility for users with impairments, alongside issues of data imbalance and model generalizability, especially in the context of affective computing. I am driven to conduct research that has tangible social impact to help others.",
+    "summary": "I am a curious and methodical recently graduated PhD in Computer Science whose research addresses accessibility in Human-Computer Interaction for users with impairments, alongside fundamental challenges of data imbalance in Machine Learning and model generalizability in biosignal-based affective computing. I am committed to conducting research that delivers actionable insights designed to yield a tangible and meaningful benefit for society.",
     "location": {
       "city": "Utrecht",
       "countryCode": "the Netherlands"
@@ -15,7 +15,7 @@
       "position": "PhD Candidate in Cybernetics",
       "url": "https://www.uu.nl/staff/JRPivinBachler",
       "startDate": "2022-11-01",
-      "summary": "Expected graduation in November 2026.",
+      "endDate":"2026-11-01",
       "highlights": [
         "Topic: Handling non-standard cases in computing from users' and models' perspectives",
         "Promotors: Prof. dr. dr. Egon L. van den Broek & Dr. Randy Gomez",
@@ -139,23 +139,24 @@
       "name": "Programming",
       "level": "Master",
       "icon": "fa-solid fa-hashtag",
-      "keywords": ["Python", "Matlab", "R", "ROS"]
+      "keywords": ["Python", "Matlab", "R", "ROS", "SPSS"]
     },
     {
       "name": "Software",
       "level": "Master",
       "icon": "fa-solid fa-hashtag",
-      "keywords": ["Overleaf", "Excel", "Inkscape", "Fusion360"]
+      "keywords": ["Git", "Overleaf", "Excel", "PowerPoint", "Inkscape"]
     },
     {
       "name": "Softskills",
       "level": "Master",
       "icon": "fa-solid fa-hashtag",
       "keywords": [
-        "Project management",
-        "Course coordination",
-        "Time management",
-        "Adaptability"
+        "Project management", 
+        "Problem-solving skills", 
+        "Strong written & oral communication",
+        "Adaptability", 
+        "Time management"
       ]
     }
   ],
