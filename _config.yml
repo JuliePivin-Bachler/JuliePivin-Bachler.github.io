@@ -543,7 +543,7 @@ jekyll_get_json:
 
 jsonresume:
   - basics
-  - current position
+  - last position
   - work experience
   - degrees
   - other education and certificates
