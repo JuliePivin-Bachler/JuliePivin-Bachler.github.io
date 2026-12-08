@@ -2,7 +2,7 @@
 layout: about
 title: About me
 permalink: /
-subtitle: <a href='https://www.uu.nl/staff/JRPivinBachler'>PhD Candidate in Cybernetics</a>, Utrecht University, the Netherlands.
+subtitle: PhD in Computer Science (Cybernetics)</a>, Utrecht University, the Netherlands. # <a href='https://www.uu.nl/staff/JRPivinBachler'>
 
 profile:
   align: right
@@ -26,11 +26,11 @@ p { text-align: justify; }
 
 #### Hi, I'm Julie!
 
-I'm a PhD candidate in the Cybernetics Group at Utrecht University's Department of Information and Computing Sciences, with an expected graduation in November 2026.
+I'm a recently graduated PhD in Computer Science from the Cybernetics Group at Utrecht University's Department of Information and Computing Sciences.
 
 **What I Work On**
 
-My research focuses on **handling non-standard cases in computing**—both from users' and models' perspectives. In practice, this means I work at the intersection of **accessibility** (ensuring users with impairments aren't left behind by technology) and **machine learning robustness** (tackling data imbalance and generalizability challenges). My thesis included one project using **biosignals for affect recognition**, which sparked my interest as biosignals can address challenges across my broader interests in affective computing, human-machine interaction, machine learning, and social robotics, motivating me to explore this direction further.
+My research focuses on **handling non-standard cases in computing**, both from users' and models' perspectives. In practice, this means I work at the intersection of **accessibility** (ensuring users with impairments aren't left behind by technology) and **machine learning robustness** (tackling data imbalance and generalizability challenges). My thesis included one project in partnership with the Honda Research Institute (Japan) using **biosignals for affect recognition** in clinical settings, which sparked my interest as biosignals can address challenges across my broader interests in affective computing, human-machine interaction, machine learning, and social robotics, motivating me to explore this direction further.
 
 **How I Got Here**
 
