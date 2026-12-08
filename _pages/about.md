@@ -29,7 +29,7 @@ I'm a recently graduated PhD in Computer Science from the Cybernetics Group at U
 
 **What I Work On**
 
-My research focuses on **handling non-standard cases in computing**, both from users' and models' perspectives. In practice, this means I work at the intersection of **accessibility** (ensuring users with impairments aren't left behind by technology) and **machine learning robustness** (tackling data imbalance and generalizability challenges). My thesis included one project in partnership with the Honda Research Institute (Japan) using **biosignals for affect recognition** in clinical settings, which sparked my interest as biosignals can address challenges across my broader interests in affective computing, human-machine interaction, machine learning, and social robotics, motivating me to explore this direction further.
+My research focuses on **handling non-standard cases in computing**, both from users' and models' perspectives. In practice, this means I work at the intersection of **accessibility** (ensuring users with impairments aren't left behind by technology) and **machine learning robustness** (tackling data imbalance and generalizability challenges). My thesis included one project in partnership with the Honda Research Institute (Japan) using **biosignals for affect recognition** in **clinical settings**, which sparked my interest as biosignals can address challenges across my broader interests in affective computing, human-machine interaction, machine learning, and social robotics, motivating me to explore this direction further.
 
 **How I Got Here**
 
